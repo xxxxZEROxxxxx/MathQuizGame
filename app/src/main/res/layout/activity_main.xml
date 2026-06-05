@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <!-- App title -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Math Quiz Game"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginTop="20dp" />
+
+    <!-- Shows current level -->
+    <TextView
+        android:id="@+id/txtLevel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Level: Easy"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginTop="8dp" />
+
+    <!-- Score display -->
+    <TextView
+        android:id="@+id/txtScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score: 0"
+        android:textSize="18sp"
+        android:textColor="#4CAF50"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <!-- The math question -->
+    <TextView
+        android:id="@+id/txtQuestion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5 + 3 = ?"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginTop="40dp" />
+
+    <!-- Answer input -->
+    <EditText
+        android:id="@+id/editAnswer"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Your answer"
+        android:inputType="numberSigned"
+        android:textSize="22sp"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp" />
+
+    <!-- Check answer button -->
+    <Button
+        android:id="@+id/btnCheck"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Check Answer"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#4CAF50" />
+
+    <!-- Result message (correct / wrong) -->
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <!-- Next question button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Next Question"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#2196F3" />
+
+    <!-- Settings button -->
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Settings"
+        android:textSize="16sp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#FF9800" />
+
+</LinearLayout>
